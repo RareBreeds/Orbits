@@ -1,12 +1,10 @@
 *Polygene* is a polyphonic rhythm generator: it plays up to 16 rhythms at once, one per channel of a polyphonic cable.
 Like [Eugene](RareBreeds_Orbits_Eugene.md), each rhythm spreads a number of *hits* over a number of *steps*, and the **VARIATION** knob gives other ways to spread them besides the most even, [Euclidean](https://en.wikipedia.org/wiki/Euclidean_rhythm), one.
 
-![Polygene, Dark theme](images/RareBreeds_Orbits_Polygene-dark.png) ![Polygene, Light theme](images/RareBreeds_Orbits_Polygene-light.png)
-
 Patch a clock into **CLK**. Each channel of the clock plays its own rhythm: a clock pulse on a channel plays that rhythm's next step, and **OUT** and **EOC** have one channel per clock channel.
 A mono clock plays only channel 1. To play more rhythms, give the clock as many channels as you need, for example by patching it into several inputs of *VCV Merge*, or with a polyphonic clock module.
 
-##### Editing a channel
+#### Editing a channel
 
 The **channel knob** at the bottom left of the display chooses which channel the knobs and buttons edit, from 1 to 16; its number is shown next to it.
 Turning it moves the knobs to that channel's settings. Each channel keeps its own settings, whether or not it's clocked.
@@ -29,14 +27,14 @@ If a channel's length is shortened past its current step, it also restarts from 
 The **RND** button randomizes the channel being edited, and repeats while held. It can be undone.
 Rack's *Randomize* (Ctrl/Cmd+R) randomizes every channel.
 
-##### Display
+#### Display
 
 Each channel is a ring of the display, channel 1 on the outside and channel 16 nearest the middle.
 Each hit is a dash, and a dot shows where the channel is in its rhythm.
 The channel being edited is in the accent colour (red in the Dark theme, light blue in the Light), channels that are clocked are white, and the rest are grey.
 In the middle are the edited channel's number of hits (top) and length (bottom).
 
-##### CV
+#### CV
 
 Every CV input is polyphonic, one channel per rhythm.
 
@@ -52,7 +50,7 @@ A trigger on a channel of the **RND input**, to the right of the display, random
 Following Rack's polyphony standard, a mono cable patched into a polyphonic input controls every channel.
 Use **Mono Input Behavior** in the context menu to make a mono cable control only channel 1 instead, separately for Sync, Length, Hits, Shift, Variation and Random.
 
-##### Outputs
+#### Outputs
 
 **OUT** sends 10V on each hit, shaped by **Beat Mode** in the context menu:
 
@@ -68,7 +66,7 @@ Use **Mono Input Behavior** in the context menu to make a mono cable control onl
 
 When reversed, the first and last steps are those in the direction of play.
 
-##### Settings
+#### Settings
 
 Right-click the panel for these settings, as well as the Theme and Light boost settings described in the [Orbits manual](plugin.md).
 
@@ -76,6 +74,6 @@ Right-click the panel for these settings, as well as the Theme and Light boost s
 - **Randomize Filter**: chooses which settings the RND button, the RND input and Randomize change: Length, Hits, Shift, Variation, Reverse and Invert. All are on by default.
 - **Mono Input Behavior**: see CV above.
 
-##### Presets
+#### Presets
 
 Polygene comes with the same factory presets as Eugene, which set the channel being edited, and *[Poly]* presets that set a different rhythm on each channel, such as Four On The Floor, Samba and standard 8th and 16th note grooves. Find them under *Preset* in the context menu.

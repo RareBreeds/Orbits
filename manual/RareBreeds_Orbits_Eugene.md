@@ -1,9 +1,7 @@
 *Eugene* is a [Euclidean rhythm](https://en.wikipedia.org/wiki/Euclidean_rhythm) generator.
 A Euclidean rhythm spreads a number of *hits* as evenly as possible over a number of *steps*, which produces many of the rhythms found in music around the world: 3 hits in 8 steps is the Cuban tresillo, and 5 in 8 the cinquillo.
 
-![Eugene, Dark theme](images/RareBreeds_Orbits_Eugene-dark.png) ![Eugene, Light theme](images/RareBreeds_Orbits_Eugene-light.png)
-
-Patch a clock into **CLK**. Each clock pulse plays the next step of the rhythm, and **OUT** sends a trigger on every step that's a hit.
+Patch a clock into **CLK**. Each clock pulse plays the next step of the rhythm, and **OUT** sends a signal on every step that's a hit.
 
 The **LENGTH** knob sets the number of steps in the rhythm, from 1 to 32.
 
@@ -20,7 +18,7 @@ If the length is shortened past the current step, the rhythm also restarts from 
 **REV** plays the rhythm backwards (anticlockwise); after a restart it starts from the last step.
 **INV** swaps hits and rests: the steps that were hits are silent and the rest play.
 
-##### Display
+#### Display
 
 ![Eugene's display](images/eugene-display.png)
 
@@ -29,7 +27,7 @@ When inverted, hits are shown as outlines instead.
 The step that has just played is circled, and the triangle shows the shift: it points to where the rhythm started before it was shifted.
 In the middle are the number of hits (top) and the length (bottom), with an arrow showing the direction of play.
 
-##### CV
+#### CV
 
 LENGTH, HITS and SHIFT each have a CV input and an attenuator knob above it.
 The input takes ±5V, which is scaled by the attenuator (0% to 100%) and added to the knob:
@@ -41,7 +39,7 @@ The CV inputs next to REV and INV are gates that override their buttons while pa
 
 A trigger on the **RND** input randomizes the module, the same as Rack's *Randomize* (Ctrl/Cmd+R).
 
-##### Outputs
+#### Outputs
 
 **OUT** sends a 10V signal on each hit, shaped by **Beat Mode** in the context menu:
 
@@ -57,13 +55,13 @@ A trigger on the **RND** input randomizes the module, the same as Rack's *Random
 
 When reversed, the first and last steps are those in the direction of play.
 
-##### Settings
+#### Settings
 
 Right-click the panel for these settings, as well as the Theme and Light boost settings described in the [Orbits manual](plugin.md).
 
 - **Beat Mode** and **EOC Mode**: see Outputs above.
 - **Randomize Filter**: chooses which controls Randomize and the RND input change: the LENGTH, HITS and SHIFT knobs, their CV attenuators, and the REV and INV buttons. All are on by default.
 
-##### Presets
+#### Presets
 
 Eugene comes with factory presets of rhythms from around the world and from well-known songs, such as Bossa Nova, Samba, Tresillo and Take Five. Find them under *Preset* in the context menu.
