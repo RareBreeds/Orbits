@@ -66,3 +66,13 @@ Right-click the panel for these settings, as well as the Theme and Light boost s
 #### Presets
 
 Eugene comes with factory presets of rhythms from around the world and from well-known songs, such as Bossa Nova, Samba, Tresillo and Take Five. Find them under *Preset* in the context menu.
+
+#### Videos and patches
+
+- [Omri Cohen: 5 New Modules to experiment with in VCV Rack in January 2021](https://www.youtube.com/watch?v=LTSPj2sUYtg&t=1590s), from 26:30.
+- [Omri Cohen: What do Euclidean Sequencers have to do with Polyrhythms and Polymeters?](https://www.youtube.com/watch?v=TSYzCZTIFaY&t=360s), from 6:00.
+- [Your Pal Rob: Instant Rhythms](https://www.youtube.com/watch?v=hbN5FpP-Q7k), a quick tour of Eugene.
+- [VCV Rack Ideas: Semi-generative patch from scratch with new Euclidean Sequencer](https://www.youtube.com/watch?v=dcKi_-m3S_0), a patch built around Eugene.
+- [Synthetic Sound Exploration: Eugene swings](https://www.youtube.com/watch?v=YSuX5vXm8a4), Eugene on a swung clock driving another sequencer ([patch](https://patchstorage.com/eugene-swings/)).
+
+For more patch ideas, see [patches using Eugene](https://patchstorage.com/platform/vcv-rack/?search_query=eugene) on PatchStorage, including the entries to VCV Patching Challenge #59, which was built around Eugene.

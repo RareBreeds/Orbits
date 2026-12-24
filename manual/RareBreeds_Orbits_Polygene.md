@@ -87,3 +87,10 @@ Polygene comes with the same factory presets as Eugene, which set the channel be
 - **TriggerEachChannel**: one hit in 32 steps on every channel, each two steps after the last, so with a 16-channel clock the channels trigger in turn.
 
 Channels a preset doesn't set keep their settings.
+
+#### Videos and patches
+
+- [Your Pal Rob: Instant Rhythms 2](https://www.youtube.com/watch?v=R40nj87Iscs), a tour of Polygene.
+- [VCV Rack Ideas: PolyGene, powerful 16 track euclidean sequencer](https://www.youtube.com/watch?v=5q7ujPrInZo), a patch built from scratch around Polygene.
+
+For more patch ideas, see [patches using Polygene](https://patchstorage.com/platform/vcv-rack/?search_query=polygene) on PatchStorage.
