@@ -8,7 +8,7 @@ Euclidean rhythm generators for [VCV Rack](https://vcvrack.com/).
 - [Polygene](manual/RareBreeds_Orbits_Polygene.md) - Polyphonic Rhythm Generator
 
 ## Manual
-The user manual is in [`manual/`](manual/plugin.md), in [VCV Rack's manual format](https://vcvrack.com/manual/PluginGuide#User-manuals). It's packaged with the plugin and shown on the [VCV Library](https://library.vcvrack.com/RareBreeds_Orbits).
+The user manual is in [`manual/`](manual/plugin.md), in [VCV Rack's manual format](https://vcvrack.com/manual/PluginGuide#User-manuals). It's packaged with the plugin and shown on the [VCV Library](https://library.vcvrack.com/RareBreeds_Orbits). To see how it will look there, run `scripts/preview-manual.py --open`, which needs [pandoc](https://pandoc.org/installing.html): it renders the manual into copies of the live Library pages in `build/manual-preview/`.
 
 See the [changelog](CHANGELOG.md) for what's changed in each version.
 
