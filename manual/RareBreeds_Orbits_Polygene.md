@@ -79,14 +79,13 @@ Right-click the panel for these settings, as well as the Theme and Light boost s
 
 #### Presets
 
-Find these under *Preset* in the context menu.
 Polygene comes with the same factory presets as Eugene, which set the channel being edited, and *[Poly]* presets, which set several channels at once:
 
 - **Standard8thNoteGroove** and **Standard16thNoteGroove**: kick, snare and hi-hat on channels 1 to 3.
 - **FourOnTheFloor** and **Samba**: drum patterns on channels 1 to 4.
 - **TriggerEachChannel**: one hit in 32 steps on every channel, each two steps after the last, so with a 16-channel clock the channels trigger in turn.
 
-Channels a preset doesn't set keep their settings.
+Channels a preset doesn't set keep their settings. Find the presets under *Preset* in the context menu.
 
 #### Videos and patches
 
