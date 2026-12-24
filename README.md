@@ -26,7 +26,7 @@ The same sources also build for the [4ms MetaModule](https://4mscompany.com/meta
 
     make -C tests
 
-builds and runs the unit tests that don't need VCV Rack, after checking the panel and component SVGs with `xmllint`. The other targets build against Rack, so give them `RACK_DIR` as an absolute path to a Rack SDK, or a Rack source directory with libRack built:
+builds and runs the unit tests that don't need VCV Rack, after checking the panel and component SVGs with `xmllint` and that the headers generated from them are up to date (regenerate them with `scripts/gen-headers.sh`). The other targets build against Rack, so give them `RACK_DIR` as an absolute path to a Rack SDK, or a Rack source directory with libRack built:
 
 - `make -C tests rack RACK_DIR=...`: tests that use Rack, such as patch loading and the modules' outputs.
 - `make -C tests widgets RACK_DIR=...`: opens a Rack window and checks both modules' widgets in each theme: every param, input and output has a widget, everything is drawn inside the panel, and each widget draws something. Needs a display.
@@ -35,7 +35,7 @@ builds and runs the unit tests that don't need VCV Rack, after checking the pane
 - `make -C tests all RACK_DIR=...`: runs the unit tests, `rack`, `widgets` and `compare` in turn, stopping at the first failure.
 - `make -C tests bench RACK_DIR=...`: engine and drawing benchmarks.
 
-The unit, `rack` and `widgets` tests use AddressSanitizer and UndefinedBehaviorSanitizer. The tests use [doctest](https://github.com/doctest/doctest), which is included in `tests/doctest/`; the only other dependency is `xmllint`.
+The unit, `rack` and `widgets` tests use AddressSanitizer and UndefinedBehaviorSanitizer. The tests use [doctest](https://github.com/doctest/doctest), which is included in `tests/doctest/`; the only other dependencies are `xmllint` and `python3`.
 
 ## License
 The source code is licensed under the GPLv3, and the graphics under CC BY-NC-ND 4.0. See [LICENSE.md](LICENSE.md) for details, including the licenses of the font and doctest.
