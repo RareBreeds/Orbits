@@ -13,7 +13,7 @@ Rotating it changes which part of the pattern plays first.
 
 Rhythms always start at the first step, at 12 o'clock on the display.
 A trigger on the **SYNC** input, or pressing the button below it, restarts the rhythm there, so it can be kept in time with another sequencer or a reset signal. Nothing plays on the sync itself: the next clock plays the first step.
-If the length is shortened past the current step, the rhythm also restarts from the first step.
+If the length is shortened past the current step, the rhythm also restarts.
 
 **REV** plays the rhythm backwards (anticlockwise); after a restart it starts from the last step.
 **INV** swaps hits and rests: the steps that were hits are silent and the rest play.

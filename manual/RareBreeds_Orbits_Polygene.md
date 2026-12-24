@@ -24,7 +24,7 @@ The number of variations, up to 32, depends on the length and hits, and the tool
 **REV** plays the channel's rhythm backwards (anticlockwise). **INV** swaps its hits and rests.
 
 Every rhythm starts at the first step, at 12 o'clock. A trigger on a channel of the **SYNC** input restarts that channel's rhythm there, and the button below the input restarts every channel. Nothing plays on the sync itself: the next clock plays the first step.
-If a channel's length is shortened past its current step, it also restarts from the first step.
+If a channel's length is shortened past its current step, it also restarts.
 
 The **RND** button randomizes the channel being edited, and repeats while held. It can be undone.
 Rack's *Randomize* (Ctrl/Cmd+R) randomizes every channel.
