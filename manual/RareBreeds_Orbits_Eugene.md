@@ -24,7 +24,7 @@ If the length is shortened past the current step, the rhythm also restarts from 
 
 Each step is a circle around the display: hits are large circles and rests small dots.
 When inverted, hits are shown as outlines instead.
-The step that has just played is circled, and the triangle shows the shift: it points to where the rhythm started before it was shifted.
+The step that has just played is circled, and the triangle shows the shift: it marks where the start of the pattern has moved to, at 12 o'clock with no shift and moving clockwise as SHIFT is turned up.
 In the middle are the number of hits (top) and the length (bottom), with an arrow showing the direction of play.
 
 #### CV
