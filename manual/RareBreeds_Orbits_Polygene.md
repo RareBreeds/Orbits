@@ -1,5 +1,5 @@
 *Polygene* is a polyphonic rhythm generator: it plays up to 16 rhythms at once, one per channel of a polyphonic cable.
-Like [Eugene](RareBreeds_Orbits_Eugene.md), each rhythm spreads a number of *hits* over a number of *steps*, and the **VARIATION** knob gives other ways to spread them besides the most even, [Euclidean](https://en.wikipedia.org/wiki/Euclidean_rhythm), one.
+Like [Eugene](RareBreeds_Orbits_Eugene.md), each rhythm spreads a number of *hits* over a number of *steps* as a [Euclidean rhythm](https://en.wikipedia.org/wiki/Euclidean_rhythm), and the **VARIATION** knob gives other, less even ways to spread them.
 
 Patch a clock into **CLK**. Each channel of the clock plays its own rhythm: a clock pulse on a channel plays that rhythm's next step, and **OUT** and **EOC** have one channel per clock channel.
 A mono clock plays only channel 1. To play more rhythms, give the clock as many channels as you need, for example by patching it into several inputs of *VCV Merge*, or with a polyphonic clock module.
