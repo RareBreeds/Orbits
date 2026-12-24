@@ -1,6 +1,8 @@
 *Eugene* is a [Euclidean rhythm](https://en.wikipedia.org/wiki/Euclidean_rhythm) generator.
 A Euclidean rhythm spreads a number of *hits* as evenly as possible over a number of *steps*, which produces many of the rhythms found in music around the world: 3 hits in 8 steps is the Cuban tresillo, and 5 in 8 the cinquillo.
 
+![Eugene, Dark theme](images/RareBreeds_Orbits_Eugene-dark.png)
+
 Patch a clock into **CLK**. Each clock pulse plays the next step of the rhythm, and **OUT** sends a signal on every step that's a hit.
 
 The **LENGTH** knob sets the number of steps in the rhythm, from 1 to 32.
