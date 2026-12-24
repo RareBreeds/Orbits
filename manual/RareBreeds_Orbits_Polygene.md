@@ -11,7 +11,8 @@ Turning it moves the knobs to that channel's settings. Each channel keeps its ow
 
 The **LENGTH** knob sets the number of steps in the rhythm, from 1 to 32.
 
-The **HITS** knob sets how many of those steps are hits, as a proportion of the length; its tooltip shows the number of hits being played, e.g. "5 / 16".
+The **HITS** knob sets how many of those steps are hits, as a proportion of the length: at 50%, a 16-step rhythm has 8 hits and a 7-step rhythm 4 (3.5, rounded up).
+Its tooltip shows the number of hits being played, e.g. "5 / 16".
 
 The **SHIFT** knob rotates the rhythm clockwise by up to 31 steps, wrapping around at the length. For example, on an 8-step rhythm, a shift of 8 is the same as 0.
 
