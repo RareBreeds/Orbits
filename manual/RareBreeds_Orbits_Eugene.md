@@ -42,7 +42,7 @@ A trigger on the **RND** input randomizes the module, the same as Rack's *Random
 
 #### Outputs
 
-**OUT** sends a 10V signal on each hit, shaped by **Beat Mode** in the context menu:
+**OUT** sends 10V on each hit, shaped by **Beat Mode** in the context menu:
 
 - **Pulse** (default): a 1 ms trigger on each hit.
 - **Gate**: high from each hit until the next step, with a 1 ms gap at the start of each hit so that consecutive hits retrigger.
