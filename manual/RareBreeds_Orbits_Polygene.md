@@ -15,6 +15,7 @@ The **HITS** knob sets how many of those steps are hits, as a proportion of the 
 Its tooltip shows the number of hits being played, e.g. "5 / 16".
 
 The **SHIFT** knob rotates the rhythm clockwise by up to 31 steps, wrapping around at the length. For example, on an 8-step rhythm, a shift of 8 is the same as 0.
+Rotating it changes which part of the pattern plays first.
 
 The **VARIATION** knob chooses between the different ways of spreading the hits over the steps.
 Fully anticlockwise is variation 1, the even Euclidean rhythm.
