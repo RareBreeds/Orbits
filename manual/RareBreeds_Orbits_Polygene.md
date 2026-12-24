@@ -16,8 +16,10 @@ The **HITS** knob sets how many of those steps are hits, as a proportion of the 
 The **SHIFT** knob rotates the rhythm clockwise by up to 31 steps, wrapping around at the length. For example, on an 8-step rhythm, a shift of 8 is the same as 0.
 
 The **VARIATION** knob chooses between the different ways of spreading the hits over the steps.
-Fully anticlockwise is variation 1, the even Euclidean rhythm; turning it clockwise gives less even arrangements of the same hits, with more of them bunched together.
-The number of variations depends on the length and hits, and the tooltip shows which is playing, e.g. "4 / 12".
+Fully anticlockwise is variation 1, the even Euclidean rhythm.
+Each variation after that moves a single hit by one step, so neighbouring variations sound alike.
+No variation is a rotation of another.
+The number of variations, up to 32, depends on the length and hits, and the tooltip shows which is playing, e.g. "4 / 12".
 
 **REV** plays the channel's rhythm backwards (anticlockwise). **INV** swaps its hits and rests.
 
